@@ -41,4 +41,5 @@ The application workflow for building resources which embed other resources (e.g
 # Resources
 * [Spring Hateoas](https://github.com/spring-projects/spring-hateoas)
 * [HAL](http://stateless.co/hal_specification.html)
+* [Haters Gonna HATEOAS](http://timelessrepo.com/haters-gonna-hateoas)
 * [Exposing and Managing Links with Spring HATEOAS](http://city81.blogspot.co.uk/2013/06/exposing-and-managing-links-with-spring.html)
